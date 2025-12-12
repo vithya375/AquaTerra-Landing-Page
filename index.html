@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AquaTerra | Hydroponic Home Garden Kits</title>
+
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+            <div class="container nav-flex">
+        <img src="C:\Users\gvith\OneDrive\Desktop\riseintern\images\logo1.png"
+             alt="AquaTerra Logo" class="logo">
+
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+
+    <!-- Hero Section -->
+    <header id="hero" class="section">
+        <div class="container hero-wrapper">
+            <div class="hero-content">
+                <h1>Fresh Starts Here. Grow Your Kitchen Sustainably.</h1>
+                <p>Beautiful, silent, and fully automated hydroponic kits designed for
+                    modern apartments. Just 10 minutes of care per week.</p>
+                <a href="#pricing" class="cta-button primary">Explore Starter Kits</a>
+            </div>
+
+            <img src="C:\Users\gvith\OneDrive\Desktop\riseintern\images\sideimg.png" alt="AquaTerra Home Kit" class="hero-image">
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="container">
+            <h2>Why AquaTerra is the Future of Home Farming</h2>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Zero Soil, Zero Mess</h3>
+                    <p>Grow fresh veggies using clean, recirculated water. No dirt, no pests —
+                        only pure growth.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Sunlight, Anytime</h3>
+                    <p>Energy-efficient LED lights mimic natural daylight for 24/7 optimal
+                        growth.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Smart App Monitoring</h3>
+                    <p>Check water levels, lighting schedules, and nutrient balance right from
+                        your phone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section dark-bg">
+        <div class="container">
+            <h2>Loved by Home Gardeners</h2>
+
+            <div class="testimonial-flex">
+                <blockquote class="testimonial-card">
+                    <p>"I never knew growing greens could be this easy! My herbs are healthy
+                        all year round."</p>
+                    <footer>— Sarah, NYC</footer>
+                </blockquote>
+
+                <blockquote class="testimonial-card">
+                    <p>"100% pesticide-free produce at home. It has changed my eating habits
+                        completely."</p>
+                    <footer>— Mark, Texas</footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section">
+        <div class="container">
+            <h2>Choose Your Perfect Kit</h2>
+
+            <div class="pricing-grid">
+
+                <div class="plan-card">
+                    <h3>Sprout Kit</h3>
+                    <p class="price">$199 <span>one-time</span></p>
+
+                    <ul>
+                        <li>4-Pod Hydroponic System</li>
+                        <li>Basic App Monitoring</li>
+                        <li>3-Month Seed + Nutrient Pack</li>
+                    </ul>
+
+                    <a href="#" class="cta-button secondary">Select Sprout</a>
+                </div>
+
+                <div class="plan-card highlight">
+                    <span class="badge">Most Popular</span>
+                    <h3>Harvest Bundle</h3>
+                    <p class="price">$349 <span>one-time</span></p>
+
+                    <ul>
+                        <li>12-Pod System (Veggies + Herbs)</li>
+                        <li>Advanced Monitoring</li>
+                        <li>Automated Nutrient Dispenser</li>
+                        <li>6-Month Seed + Nutrient Pack</li>
+                    </ul>
+
+                    <a href="#" class="cta-button primary">Go for Harvest</a>
+                </div>
+
+                <div class="plan-card">
+                    <h3>Pro Grower</h3>
+                    <p class="price">Contact Us</p>
+
+                    <ul>
+                        <li>24-Pod Modular System</li>
+                        <li>Custom Water & Light Cycles</li>
+                        <li>Dedicated Support</li>
+                    </ul>
+
+                    <a href="#contact" class="cta-button secondary">Contact Sales</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Have a Question? Contact Us</h2>
+
+            <form id="contactForm" action="#" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required />
+
+                <input type="email" name="email" placeholder="Your Email" required />
+
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+               <button type="submit" class="cta-button primary" id="sendMsgBtn">Send Message</button>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 AquaTerra. All Rights Reserved.</p>
+    </footer>
+   <script>
+    const contactForm = document.getElementById("contactForm");
+
+    contactForm.addEventListener("submit", function(event) {
+        // Prevent default form submission
+        event.preventDefault();
+
+        // Get field values
+        const name = contactForm.name.value.trim();
+        const email = contactForm.email.value.trim();
+        const message = contactForm.message.value.trim();
+
+        // Check if all fields are filled
+        if (name && email && message) {
+            alert("Your message has been sent! We will get back to you soon.");
+            contactForm.reset(); // Optional: clear the form after sending
+        } else {
+            alert("Please fill in all fields before sending.");
+        }
+    });
+</script>
+
+</body>
+
+</html>
